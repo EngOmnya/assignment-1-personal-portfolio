@@ -1,0 +1,230 @@
+* {
+   box-sizing: border-box;
+}
+  /*                  &&&          parent          &&&                 */
+
+.parent{
+  width: 80%;
+  margin: auto;
+  background-color: #f3f6fa;
+  padding: 20px 40px;
+  border-radius: 20px;
+}
+/*            &&&          header             &&&           */
+.header{
+    width: 80%;
+  margin: auto;
+  padding: 20px;
+     background-color: #18487b;
+      text-align: center;
+        color:white;
+        border-radius: 20px;
+        margin-bottom: 20px;
+  
+}
+.header p{
+    color: #5e84b0;
+}
+.header button{
+    color: white;
+   background-color: #2f5178;
+   border: 1px solid  #103b69 ;
+    border-radius: 30px;
+    
+    padding:7px 10px;
+  
+  }
+ 
+  /*                  &&&          about          &&&                 */
+ 
+   .about-me{
+        width: 80%;
+         margin: auto;
+         padding: 20px;
+     background-color: #ffffff;
+     
+        color:white;
+        border-radius: 20px;
+        margin-bottom: 20px;
+       
+       
+  
+
+   }
+  .about-me p{
+    color:black;
+    padding: 5px;
+  }
+   .about-me .text{
+    margin-top: 40px;
+    padding: 10px;
+   }
+  h2{
+    color : #0b3d73;
+  } 
+  .about-me img{
+    border-radius: 50%;
+    float: left;
+    margin: 30px;
+  }
+  .clear{
+    clear: both;
+  }
+  .about-me button{
+    color: white;
+    background-color:#0b65ad ;
+    border-radius: 10px;
+    padding: 10px 20px;
+    border-width: 0;
+  }
+  .about-me span{
+    color : #0c65ad;
+  }
+/*            &&&          skills             &&&           */
+
+  .skills{
+     width: 80%;
+         margin: auto;
+         padding: 20px;
+     background-color: #ffffff;
+     
+        color:black;
+        border-radius: 20px;
+        margin-bottom: 20px;
+       
+  
+  }
+  .skills h5{
+    color : #0c65ad;
+    padding: 20px;
+   
+  }
+   .box{
+
+    width: 25%;
+    float: left;
+     padding: 5px;
+   
+    
+    
+ 
+  }
+.inner{
+  background-color: whitesmoke;
+
+  border-radius: 10px;
+}
+.skills p{
+padding-left: 20px;
+
+ 
+}
+  /*                  &&&          experence          &&&                 */
+.exper{
+    width: 80%;
+         margin: auto;
+         padding: 20px;
+     background-color: #ffffff;
+     
+        color:black;
+        border-radius: 20px;     
+        margin-bottom: 20px;
+
+}
+.exper hr{
+  margin-bottom: 30px;
+}
+.senior{
+border: 1px solid #5e84b0;
+border-radius: 10px;
+padding: 10px 20px;
+border-left:5px solid #103b69;
+}
+.senior img{
+  width:100%;
+border-radius: 50%;
+}
+.senior .image{
+  width: 50px;
+  padding: 5px;
+  border: 1px solid #5e84b0;
+  border-radius: 10px;
+  float: left;
+  margin-top: 20px;
+}
+.senior .text{
+   
+  float: left;
+  padding: 3px 30px;
+}
+.junior{
+border: 1px solid #5e84b0;
+border-radius: 10px;
+padding: 10px 20px;
+border-left:5px solid #103b69;
+margin-top: 20px;
+}
+.junior img{
+  width:100%;
+border-radius: 50%;
+}
+.junior .image{
+  width: 50px;
+  padding: 5px;
+  border: 1px solid #5e84b0;
+  border-radius: 10px;
+  float: left;
+  margin-top: 20px;
+}
+.junior .text{
+   
+  float: left;
+  padding: 3px 30px;
+}
+
+
+  /*                  &&&          contact          &&&                 */
+
+.contact{
+
+background-color:#18487b;
+margin-bottom: 20px;
+   width: 80%;
+         margin: auto;
+         padding: 20px;
+   
+     
+        color:white;
+        border-radius: 20px;
+        margin-bottom: 20px;
+
+
+}
+.contact h2{
+  color: white;
+}
+ .contact button{
+    color: white;
+    background-color:#3f6a8d ;
+    border-radius: 10px;
+    padding: 10px 20px;
+    border-width: 0;
+  }
+
+    /*                  &&&          footer          &&&                 */
+
+.footer{
+  color: #ffffff;
+    background-color:#071A35 ;
+     text-align: center;
+   width: 80%;
+         margin: auto;
+         padding: 20px;
+         border-radius: 20px;
+         margin-bottom: 20px;
+  
+}
+ 
+.footer span{
+    color: #61a1e5 ;
+}
